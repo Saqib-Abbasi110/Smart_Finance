@@ -5,7 +5,7 @@ warnings and see where the money goes. Built for the SZABIST University Larkana 
 
 **Stack:** Python 3.10+, Streamlit, SQLite, PyJWT, pandas, pytest, GitHub Actions
 
-**Team:** Muhammad Saqib (2480110), _add member 2_, _add member 3_
+**Team:** Muhammad Saqib (2480110), Abdul Basit (2412151), Yasir Arafat (2412195)
 
 > All demo data is fictional. Do not enter real bank credentials.
 
